@@ -1,0 +1,91 @@
+{
+  "elder_intro": {
+    "id": "elder_intro",
+    "nodes": {
+      "start": {
+        "name": "Wandering Elder",
+        "text": "Ah... a traveler. It's been so long since anyone passed through here.",
+        "portrait": "elder_neutral",
+        "next": "question"
+      },
+      "question": {
+        "name": "Wandering Elder",
+        "text": "Do you feel it? The weight of silence, the memories carried by the wind?",
+        "portrait": "elder_contemplative",
+        "choices": [
+          {
+            "text": "Yes, I feel it.",
+            "next": "feel_yes"
+          },
+          {
+            "text": "What do you mean?",
+            "next": "feel_question"
+          },
+          {
+            "text": "I should go.",
+            "next": "leave"
+          }
+        ]
+      },
+      "feel_yes": {
+        "name": "Wandering Elder",
+        "text": "Good. Those who can feel the quiet understand this place better than most.",
+        "portrait": "elder_smile",
+        "next": "about_place"
+      },
+      "feel_question": {
+        "name": "Wandering Elder",
+        "text": "This place... it holds the echoes of what once was. Listen closely, and you might hear them.",
+        "portrait": "elder_neutral",
+        "next": "about_place"
+      },
+      "about_place": {
+        "name": "Wandering Elder",
+        "text": "Long ago, this was a thriving crossroads. Now... only memories remain, scattered like leaves.",
+        "portrait": "elder_sad",
+        "choices": [
+          {
+            "text": "What happened here?",
+            "next": "what_happened"
+          },
+          {
+            "text": "Why do you stay?",
+            "next": "why_stay"
+          }
+        ]
+      },
+      "what_happened": {
+        "name": "Wandering Elder",
+        "text": "Time, traveler. Simply... time. People moved on, seeking brighter horizons. But some of us remember.",
+        "portrait": "elder_contemplative",
+        "next": "ending"
+      },
+      "why_stay": {
+        "name": "Wandering Elder",
+        "text": "Someone must remember. Someone must tend to the quiet. It's a small thing, but it matters.",
+        "portrait": "elder_smile",
+        "next": "ending"
+      },
+      "ending": {
+        "name": "Wandering Elder",
+        "text": "Walk carefully, traveler. The stones here have stories, if you take the time to listen.",
+        "portrait": "elder_neutral"
+      },
+      "leave": {
+        "name": "Wandering Elder",
+        "text": "Of course. Safe travels, wanderer.",
+        "portrait": "elder_neutral"
+      }
+    }
+  },
+  "elder_repeat": {
+    "id": "elder_repeat",
+    "nodes": {
+      "start": {
+        "name": "Wandering Elder",
+        "text": "Still here? The quiet suits you, I think.",
+        "portrait": "elder_smile"
+      }
+    }
+  }
+}

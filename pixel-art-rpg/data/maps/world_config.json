@@ -1,0 +1,12 @@
+{
+  "startingMap": "demo_map",
+  "maps": {
+    "demo_map": {
+      "name": "Forgotten Crossroads",
+      "file": "assets/maps/demo_map.json",
+      "music": "main_theme",
+      "ambience": ["wind", "distant_birds"]
+    }
+  },
+  "connections": []
+}

@@ -1,0 +1,21 @@
+{
+  "discover_central": {
+    "id": "discover_central",
+    "type": "message",
+    "title": "A Quiet Center",
+    "message": "You stand at the heart of this forgotten place. The air feels heavy with untold stories.",
+    "effects": [
+      {
+        "type": "setFlag",
+        "flag": "discovered_center",
+        "value": true
+      }
+    ]
+  },
+  "found_old_key": {
+    "id": "found_old_key",
+    "type": "item",
+    "message": "You found an Old Key. What door might it open?",
+    "itemId": "old_key"
+  }
+}

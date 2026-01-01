@@ -1,0 +1,127 @@
+/* Dialogue System Styles */
+
+.dialogue-box {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 700px;
+    background-color: rgba(15, 15, 20, 0.95);
+    border: 3px solid #4a4a4a;
+    border-radius: 8px;
+    padding: 20px;
+    display: none;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+    z-index: 50;
+}
+
+.dialogue-box.active {
+    display: flex;
+    animation: slideUp 0.4s ease-out;
+}
+
+.dialogue-portrait {
+    width: 80px;
+    height: 80px;
+    background-color: #2a2a2a;
+    border: 2px solid #555;
+    margin-right: 15px;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    display: none;
+}
+
+.dialogue-content {
+    flex: 1;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+.dialogue-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #d4af37;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dialogue-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #e8e8e8;
+    flex: 1;
+    margin-bottom: 10px;
+}
+
+.dialogue-choices {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.dialogue-choice {
+    background-color: rgba(50, 50, 60, 0.8);
+    border: 2px solid #555;
+    color: #e0e0e0;
+    padding: 10px 15px;
+    text-align: left;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.dialogue-choice:hover {
+    background-color: rgba(70, 70, 80, 0.9);
+    border-color: #888;
+    transform: translateX(5px);
+}
+
+.dialogue-choice:active {
+    background-color: rgba(40, 40, 50, 0.9);
+}
+
+.dialogue-continue {
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    color: #999;
+    font-size: 20px;
+    animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .dialogue-box {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .dialogue-portrait {
+        width: 60px;
+        height: 60px;
+    }
+
+    .dialogue-text {
+        font-size: 14px;
+    }
+
+    .dialogue-choice {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+}
